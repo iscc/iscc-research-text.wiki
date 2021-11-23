@@ -1,17 +1,17 @@
-Welcome to the iscc-research-text wiki!
+# Repositories
+These repositories have been used to generate ISCC codes for text content:
 
+## Unpaywall   
+[http://unpaywall.org/products/api](http://unpaywall.org/products/api)
 
-# Repository
+## Download   
+The text files have been downloaded to generate the ISCC codes.
 
+### Issues  
+The following issues were reported in the context of the repository (e.g. missing PDF files): 
 
-## Download
-
-### Issues
-
-
-
-## ISCC Generation
-
-### Performance of ISCC generation   
+## ISCC Generation   
+### Issues of ISCC generation     
+The following issues were reported in the context of the generation of the ISCC codes.   
 
 
